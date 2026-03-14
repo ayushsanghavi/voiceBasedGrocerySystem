@@ -1,0 +1,18 @@
+# Speech-to-Speech AI Grocery Ordering System - MVP Requirements
+
+# Core dependencies
+speechrecognition>=3.8.1
+pyaudio>=0.2.11
+pygame>=2.1.0
+gtts>=2.2.4
+
+# Database and data handling
+numpy>=1.21.0
+
+# Optional for enhanced functionality (can be commented out for basic MVP)
+# openai>=1.0.0  # For advanced AI processing if needed
+# flask>=2.0.0   # For web interface if needed
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
