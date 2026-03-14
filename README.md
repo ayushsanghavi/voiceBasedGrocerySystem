@@ -51,22 +51,6 @@ python3 -m app.main
 4. Receive an order confirmation with order ID
 5. Say "quit" or "end" to exit when prompted
 
-## 🧪 Testing
-
-Run the test suite to validate all components:
-
-```bash
-python3 test_mvp.py
-```
-
-This tests:
-- Database setup and sample data
-- Inventory management operations
-- Guardrails validation
-- Cart management
-- Order processing
-- System integration
-
 ## 📋 Supported Products
 
 The system comes pre-loaded with 10 grocery items:
