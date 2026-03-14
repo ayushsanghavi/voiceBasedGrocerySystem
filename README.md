@@ -1,4 +1,4 @@
-# voiceBasedGrocerySystem - MVP
+# voiceBasedGrocerySystem 
 
 A minimal viable product for a voice-activated grocery ordering system with strong guardrails against AI hallucination.
 
