@@ -13,7 +13,7 @@ A minimal viable product for a voice-activated grocery ordering system with stro
 ## 🏗️ System Architecture
 
 ```
-speech_to_speech_ai/
+app/
 ├── config/           # Configuration management
 ├── database/         # Database models and operations  
 ├── inventory/        # Inventory management and validation
@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ### 2. Run the System
 
 ```bash
-python3 -m speech_to_speech_ai.main
+python3 -m app.main
 ```
 
 ### 3. Start Ordering
@@ -106,7 +106,7 @@ The system implements multiple layers of validation:
 
 ## 🔧 Configuration
 
-Edit `speech_to_speech_ai/config/__init__.py` to customize:
+Edit `app/config/__init__.py` to customize:
 
 - Speech recognition settings (languages, confidence thresholds)
 - Database connections (SQLite for dev, PostgreSQL for production)

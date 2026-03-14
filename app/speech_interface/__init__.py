@@ -35,7 +35,7 @@ os.environ.setdefault("PYGAME_HIDE_SUPPORT_PROMPT", "1")
 import pygame
 import tempfile
 
-from speech_to_speech_ai.config import config
+from app.config import config
 
 
 class SpeechState(Enum):

@@ -19,12 +19,12 @@ import sys
 from typing import Dict, Any, Optional, List
 
 # Import our infrastructure modules
-from speech_to_speech_ai.config import config
-from speech_to_speech_ai.speech_interface import speech_processor, conversation_manager
-from speech_to_speech_ai.database import db_manager
-from speech_to_speech_ai.inventory import inventory_manager
-from speech_to_speech_ai.guardrails import guardrails_engine
-from speech_to_speech_ai.order_processing import cart_manager, order_processor
+from app.config import config
+from app.speech_interface import speech_processor, conversation_manager
+from app.database import db_manager
+from app.inventory import inventory_manager
+from app.guardrails import guardrails_engine
+from app.order_processing import cart_manager, order_processor
 
 
 class GroceryOrderingSystem:
@@ -45,10 +45,10 @@ class GroceryOrderingSystem:
 
         # Reduce noise from subsystem loggers
         for noisy_logger in [
-            "speech_to_speech_ai.speech_interface",
-            "speech_to_speech_ai.order_processing",
-            "speech_to_speech_ai.guardrails",
-            "speech_to_speech_ai.inventory",
+            "app.speech_interface",
+            "app.order_processing",
+            "app.guardrails",
+            "app.inventory",
         ]:
             logging.getLogger(noisy_logger).setLevel(logging.ERROR)
         

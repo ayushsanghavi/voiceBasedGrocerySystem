@@ -26,9 +26,9 @@ from enum import Enum
 import json
 from datetime import datetime
 
-from speech_to_speech_ai.database import db_manager, Product
-from speech_to_speech_ai.inventory import inventory_manager, inventory_validator
-from speech_to_speech_ai.config import config
+from app.database import db_manager, Product
+from app.inventory import inventory_manager, inventory_validator
+from app.config import config
 
 
 class ValidationLevel(Enum):

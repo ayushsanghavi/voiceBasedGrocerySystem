@@ -13,10 +13,10 @@ import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from speech_to_speech_ai.database import db_manager
-from speech_to_speech_ai.inventory import inventory_manager
-from speech_to_speech_ai.guardrails import guardrails_engine
-from speech_to_speech_ai.order_processing import cart_manager, order_processor
+from app.database import db_manager
+from app.inventory import inventory_manager
+from app.guardrails import guardrails_engine
+from app.order_processing import cart_manager, order_processor
 
 
 class SimpleGrocerySystem:

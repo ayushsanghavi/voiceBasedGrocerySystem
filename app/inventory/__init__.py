@@ -25,8 +25,8 @@ from dataclasses import dataclass, asdict
 from enum import Enum
 import json
 
-from speech_to_speech_ai.database import db_manager, Product, InventoryTransaction
-from speech_to_speech_ai.config import config
+from app.database import db_manager, Product, InventoryTransaction
+from app.config import config
 
 
 class InventoryStatus(Enum):

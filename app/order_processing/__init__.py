@@ -25,10 +25,10 @@ from dataclasses import dataclass, asdict
 from datetime import datetime
 from enum import Enum
 
-from speech_to_speech_ai.database import db_manager, Order, OrderItem, Product
-from speech_to_speech_ai.inventory import inventory_manager, inventory_validator
-from speech_to_speech_ai.guardrails import guardrails_engine
-from speech_to_speech_ai.config import config
+from app.database import db_manager, Order, OrderItem, Product
+from app.inventory import inventory_manager, inventory_validator
+from app.guardrails import guardrails_engine
+from app.config import config
 
 
 class CartStatus(Enum):

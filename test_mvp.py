@@ -13,11 +13,11 @@ import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from speech_to_speech_ai.database import db_manager
-from speech_to_speech_ai.inventory import inventory_manager, inventory_validator
-from speech_to_speech_ai.guardrails import guardrails_engine
-from speech_to_speech_ai.order_processing import cart_manager, order_processor
-from speech_to_speech_ai.main import GroceryOrderingSystem
+from app.database import db_manager
+from app.inventory import inventory_manager, inventory_validator
+from app.guardrails import guardrails_engine
+from app.order_processing import cart_manager, order_processor
+from app.main import GroceryOrderingSystem
 
 
 def test_database_setup():
@@ -202,7 +202,7 @@ def run_all_tests():
     if passed == total:
         print("\n🎉 All tests passed! The MVP is ready to use.")
         print("\nTo run the system:")
-        print("  python speech_to_speech_ai/main.py")
+        print("  python3 -m app.main")
         print("\nSay 'hello' to start ordering!")
     else:
         print(f"\n⚠️  {total - passed} test(s) failed. Please check the errors above.")
